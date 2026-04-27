@@ -1,0 +1,18 @@
+# Ignore unnecessary files
+terraform/
+ansible/
+nagios/
+.git/
+.gitignore
+*.md
+README.md
+SETUP_GUIDE.md
+PROJECT_OVERVIEW.md
+DEPLOYMENT_COMMANDS.md
+PROJECT_EXPLANATION.md
+docker-compose.yml
+Dockerfile
+.dockerignore
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
